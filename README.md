@@ -40,6 +40,10 @@ These estimates exclude taxes, media, tools, context tiers and storage. Cache cr
 
 Run `python -m pip install pytest` and `python -m pytest -q` for development. Installation may download build tools. AI-assisted development. No provider affiliation or savings guarantee.
 
+## Engineering Guide
+
+[Catch a retry storm that passes a dollar budget](docs/guides/llm-cost-retry-storm-ci-gates.md)
+
 ## Related tools
 
 Other MIT cores:
