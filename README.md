@@ -36,3 +36,14 @@ These estimates exclude taxes, media, tools, context tiers and storage. Cache cr
 [Get the Pro Kit for $19 USD](https://rxlee3.gumroad.com/l/qnrdk) if your team needs CI checks and investigation tools. Both editions permit commercial use and redistribution under MIT. Core is fully standalone.
 
 Run `python -m pip install pytest` and `python -m pytest -q` for development. Installation may download build tools. AI-assisted development. No provider affiliation or savings guarantee.
+
+## Related tools
+
+Other MIT cores:
+
+- [agent-eval-core](https://github.com/rxlee123/agent-eval-core)
+- [mcp-guard-core](https://github.com/rxlee123/mcp-guard-core)
+- [mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core)
+- [rag-eval-core](https://github.com/rxlee123/rag-eval-core)
+
+[Compare all five kits](https://rxlee123.github.io/) or [buy the Complete 5-in-1 Suite Bundle for $39](https://rxlee3.gumroad.com/l/qklfjg).
