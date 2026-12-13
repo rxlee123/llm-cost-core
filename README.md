@@ -44,6 +44,10 @@ Run `python -m pip install pytest` and `python -m pytest -q` for development. In
 
 [Catch a retry storm that passes a dollar budget](docs/guides/llm-cost-retry-storm-ci-gates.md)
 
+## Try it without installing anything
+
+Try the same checks in your browser with the free [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
+
 ## Related tools
 
 Other MIT cores:
@@ -54,3 +58,5 @@ Other MIT cores:
 - [rag-eval-core](https://github.com/rxlee123/rag-eval-core)
 
 [Compare all five kits](https://rxlee123.github.io/) or [buy the Complete 5-in-1 Suite Bundle for $39](https://rxlee3.gumroad.com/l/qklfjg).
+
+[Free browser tool](https://rxlee123.github.io/tools/llm-cost-calculator.html) · [All free tools](https://rxlee123.github.io/tools/) · [Fixed-scope RannyX Engineering Studio services](https://rxlee123.github.io/#services)
