@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-cost-core"
+version = "1.0.0"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+llm-cost-core = "llm_cost_core.cli:main"
+
+[tool.setuptools]
+packages = ["llm_cost_core"]
+
+[tool.setuptools.package-data]
+llm_cost_core = ["pricing.json"]
