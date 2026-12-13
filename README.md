@@ -2,6 +2,9 @@
 
 Estimate token spend from a JSONL log with Python 3.10+ and zero runtime dependencies. The CLI works offline. No account or API key required.
 
+> **GitHub Action (CI)** · `uses: rxlee123/llm-cost-gate-action@v1`<br>
+> [Copy the workflow for call traces](https://github.com/rxlee123/llm-cost-gate-action) · [LLM Cost Pro Kit · $19](https://rxlee3.gumroad.com/l/qnrdk)
+
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
