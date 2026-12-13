@@ -1,5 +1,7 @@
 # llm-cost-core
 
+[![CI](https://github.com/rxlee123/llm-cost-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rxlee123/llm-cost-core/actions/workflows/ci.yml)
+
 Estimate token spend from a JSONL log with Python 3.10+ and zero runtime dependencies. The CLI works offline. No account or API key required.
 
 > **GitHub Action (CI)** · `uses: rxlee123/llm-cost-gate-action@v1`<br>
