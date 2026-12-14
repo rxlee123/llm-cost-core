@@ -5,10 +5,16 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "llm-cost-core"
 version = "1.0.0"
+description = "Estimate LLM token costs offline from JSONL logs"
 requires-python = ">=3.10"
 license = "MIT"
 readme = "README.md"
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rxlee123/llm-cost-core"
+Repository = "https://github.com/rxlee123/llm-cost-core"
+Documentation = "https://rxlee123.github.io/"
 
 [project.scripts]
 llm-cost-core = "llm_cost_core.cli:main"
