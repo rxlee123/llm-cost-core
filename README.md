@@ -48,6 +48,8 @@ Run `python -m pip install pytest` and `python -m pytest -q` for development. In
 
 ## Try it without installing anything
 
+Use [`llm-cost-mcp-server`](https://github.com/rxlee123/llm-cost-mcp-server) in your MCP client. [Official MCP Registry](https://registry.modelcontextprotocol.io/) ID: `io.github.rxlee123/llm-cost-mcp-server`.
+
 Try the same checks in your browser with the free [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
 
 ## Related tools
