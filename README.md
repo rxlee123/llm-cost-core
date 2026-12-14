@@ -52,6 +52,10 @@ Use [`llm-cost-mcp-server`](https://github.com/rxlee123/llm-cost-mcp-server) in 
 
 Try the same checks in your browser with the free [LLM Token Cost & Retry-Storm Calculator](https://rxlee123.github.io/tools/llm-cost-calculator.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
 
+## Retry-storm audit
+
+Use the free [Retry-Storm Simulator](https://rxlee123.github.io/tools/llm-retry-storm-simulator.html) or run the zero-dependency [llm_retry_audit.py audit CLI](https://gist.github.com/rxlee123/78c0ff33c2f18c1aa8094c0d263766ac) locally.
+
 ## Related tools
 
 Other MIT cores:
