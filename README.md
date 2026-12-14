@@ -70,3 +70,6 @@ Other MIT cores:
 The [7-in-1 All-Access Suite ($49)](https://rxlee3.gumroad.com/l/memccg) saves $80 compared with buying all seven kits separately.
 
 [Free browser tool](https://rxlee123.github.io/tools/llm-cost-calculator.html) · [All free tools](https://rxlee123.github.io/tools/) · [Fixed-scope RannyX Engineering Studio services](https://rxlee123.github.io/#services)
+
+
+Context packing: [llm_context_pack_audit.py](https://gist.github.com/rxlee123/4a3962216671001a1d60c12f3ebbd478) — stdlib prompt/RAG budget audit.
